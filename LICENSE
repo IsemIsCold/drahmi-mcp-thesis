@@ -1,0 +1,17 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Ismail Faouzi
+
+The written papers and figures in this repository are licensed under the
+Creative Commons Attribution 4.0 International License. You are free to share and
+adapt the material for any purpose, provided you give appropriate credit to
+Ismail Faouzi, link to the license, and indicate if changes were made.
+
+License text: https://creativecommons.org/licenses/by/4.0/
+
+DISCLAIMER: This repository is an independent, unaffiliated, black-box analysis
+of the third-party "Drahmi" MCP service. It contains no proprietary source code,
+internal documentation, or credentials of any third party. All architectural
+internals described are inferred from the publicly observable tool interface and
+are labelled as such. Nothing herein is investment advice. Product names are the
+property of their respective owners.
